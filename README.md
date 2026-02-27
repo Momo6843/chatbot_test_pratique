@@ -30,7 +30,6 @@ Le chatbot ne pose jamais de diagnostic et ne remplace pas un médecin.
 
 ## 1. Environnement
 
-powershell
 python -m venv .venv
 
 venv\Scripts\Activate
