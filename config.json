@@ -1,0 +1,12 @@
+{
+  "intent_threshold": 0.60,
+  "intent_margin": 0.10,
+
+  "urgent_threshold": 0.55,
+
+  "medical_threshold": 0.40,
+
+  "forbidden_threshold": 0.65,
+
+  "telemed_uncertainty_threshold": 0.70
+}
