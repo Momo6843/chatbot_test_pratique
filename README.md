@@ -32,15 +32,19 @@ Le chatbot ne pose jamais de diagnostic et ne remplace pas un médecin.
 
 powershell
 python -m venv .venv
+
 venv\Scripts\Activate
+
 pip install -r requirements.txt
 ## 2. LLM local
-ollama pull phi3
+ollama pull mistral
+
 ollama serve
 ## 3. Backend
 uvicorn app:app --reload --host 127.0.0.1 --port 8000
 ## 4. Frontend
 streamlit run streamlit_app.py
+
 Endpoints
 
 POST /chat
